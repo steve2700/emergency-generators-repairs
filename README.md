@@ -7,7 +7,7 @@ pnpm install
 pnpm dev        # http://localhost:3000
 pnpm build      # static site in /out
 ```
-
+## hope this will work
 ## Change contact details in one file
 Phone, WhatsApp, email, domain and service area: `lib/site.ts`. Also update the domain in `public/robots.txt`.
 
